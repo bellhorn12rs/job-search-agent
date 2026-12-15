@@ -34,7 +34,7 @@
   "greenhouse:databricks:8937336002": {
     "company": "databricks",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "title": "Solutions Architect (Pre-sales) - Kansai Region",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002"
@@ -42,7 +42,7 @@
   "greenhouse:dataiku:6281521004": {
     "company": "dataiku",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "new",
     "title": "Salesforce Administrator",
     "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281521004"
@@ -135,6 +135,14 @@
     "title": "Revenue Operations Manager - EMEA",
     "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8043300003"
   },
+  "greenhouse:launchdarkly:8217232003": {
+    "company": "launchdarkly",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "status": "new",
+    "title": "Senior Quote-to-Cash Architect, GTM Systems",
+    "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8217232003"
+  },
   "greenhouse:pinterest:8011573": {
     "company": "pinterest",
     "first_seen": "2026-10-02",
@@ -150,6 +158,14 @@
     "status": "new",
     "title": "Sales Strategy & Operations Lead | Tech, Telco, Travel & Entertainment ",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8120416"
+  },
+  "greenhouse:pinterest:8130619": {
+    "company": "pinterest",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "status": "new",
+    "title": "Sales Strategy & Operations Lead (tvScientific)",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130619"
   },
   "greenhouse:salesloft:8119953": {
     "company": "salesloft",
