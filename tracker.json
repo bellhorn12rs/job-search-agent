@@ -34,7 +34,7 @@
   "greenhouse:databricks:8937336002": {
     "company": "databricks",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "new",
     "title": "Solutions Architect (Pre-sales) - Kansai Region",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002"
@@ -42,7 +42,7 @@
   "greenhouse:dataiku:6281521004": {
     "company": "dataiku",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "new",
     "title": "Salesforce Administrator",
     "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281521004"
@@ -54,6 +54,14 @@
     "status": "new",
     "title": "Director, Enterprise Sales Field Operations, Americas",
     "url": "https://www.fivetran.com/careers/job?gh_jid=8209821003"
+  },
+  "greenhouse:fivetran:8235731003": {
+    "company": "fivetran",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "new",
+    "title": "Revenue Operations Manager",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8235731003"
   },
   "greenhouse:gitlab:8612937002": {
     "company": "gitlab",
@@ -138,7 +146,7 @@
   "greenhouse:launchdarkly:8217232003": {
     "company": "launchdarkly",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "new",
     "title": "Senior Quote-to-Cash Architect, GTM Systems",
     "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/8217232003"
@@ -162,7 +170,7 @@
   "greenhouse:pinterest:8130619": {
     "company": "pinterest",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "new",
     "title": "Sales Strategy & Operations Lead (tvScientific)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130619"
